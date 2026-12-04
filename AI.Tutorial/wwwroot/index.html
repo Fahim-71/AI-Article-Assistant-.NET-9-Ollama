@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Article Assistant</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="layout">
+    <aside>
+      <h1>AI Article Assistant</h1>
+      <p>Powered by Ollama and .NET 9</p>
+      <button id="refreshArticles">Refresh articles</button>
+      <div id="articles" aria-live="polite"></div>
+    </aside>
+    <section class="chat">
+      <div id="messages" aria-live="polite"></div>
+      <form id="chatForm">
+        <input id="prompt" autocomplete="off" placeholder="Ask about articles or .NET..." required>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

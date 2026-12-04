@@ -1,0 +1,7 @@
+**/bin/
+**/obj/
+**/ollama_data/
+.vs/
+.vscode/
+*.user
+*.suo
